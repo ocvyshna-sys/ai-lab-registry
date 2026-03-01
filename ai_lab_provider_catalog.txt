@@ -1,0 +1,74 @@
+# ==========================================
+# AI Lab Official Provider Registry
+# Fully aligned with backend feature IDs
+# ==========================================
+
+# ------------------------------------------
+# IMAGE TO IMAGE
+# ------------------------------------------
+
+[image_to_image]
+
+provider = diffusers | HuggingFace Diffusers | priority:1 | version:0.1.0
+  model = diffusers:sd15 | Stable Diffusion 1.5 | version:1.0 | url:https://huggingface.co/runwayml/stable-diffusion-v1-5
+  model = diffusers:sdxl | SDXL Base 1.0 | version:1.0 | url:https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
+
+
+# ------------------------------------------
+# IMAGE TO VIDEO
+# ------------------------------------------
+
+[image_to_video]
+
+provider = diffusers_video | Diffusers Video Pipeline | priority:1 | version:0.1.0
+  model = diffusers_video:svd | Stable Video Diffusion | version:1.0 | url:https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt
+
+
+# ------------------------------------------
+# FACE SWAP
+# ------------------------------------------
+
+[face_swap]
+
+provider = insightface | InsightFace Face Swap | priority:1 | version:0.1.0
+  model = insightface:buffalo_l | Buffalo_L Model | version:1.0 | url:https://github.com/deepinsight/insightface
+
+
+# ------------------------------------------
+# IMAGE ENHANCEMENT
+# ------------------------------------------
+
+[image_enhancement]
+
+provider = real_esrgan | Real-ESRGAN | priority:1 | version:0.1.0
+  model = real_esrgan:x4plus | RealESRGAN x4plus | version:1.0 | url:https://github.com/xinntao/Real-ESRGAN
+
+
+# ------------------------------------------
+# AI RESHAPING (Pipeline placeholder)
+# ------------------------------------------
+
+[ai_reshaping]
+
+provider = local_stub | Local Stub Reshaping | priority:99 | version:0.0.1
+  model = local_stub:auto | Auto Reshape | version:0.0 | url:
+
+
+# ------------------------------------------
+# MANUAL RESHAPING
+# ------------------------------------------
+
+[manual_reshaping]
+
+provider = local_stub | Local Stub Manual | priority:99 | version:0.0.1
+  model = local_stub:auto | Manual Control | version:0.0 | url:
+
+
+# ------------------------------------------
+# INGEST (System / Builtin)
+# ------------------------------------------
+
+[ingest]
+
+provider = builtin | Builtin Ingest Engine | priority:1 | version:0.1.0
+  model = builtin:default | Default Ingest | version:1.0 | url:
